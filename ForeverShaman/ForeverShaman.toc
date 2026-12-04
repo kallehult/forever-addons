@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Forever Shaman
+## Notes: Lightning Shield, Lesser Healing Wave under 50% liv, och Lightning Bolt vid 5 Maelstrom Weapon.
+## Version: 0.3.0
+## SavedVariablesPerCharacter: ForeverShamanDB
+## IconTexture: Interface\Icons\Spell_Nature_LightningShield
+
+Core.lua
+Modules/LightningShield.lua
+Modules/LesserHealingWave.lua
+Modules/MaelstromBolt.lua
