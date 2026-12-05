@@ -238,4 +238,10 @@ function module:OnEnable()
 	else
 		ns:Print("Barkskin är inte kopplad än. Skriv /reload när du är inne på druiden.")
 	end
+
+	ns:RegisterButton({
+		key = "barkskin",
+		label = "Barkskin",
+		frame = frame,
+	})
 end

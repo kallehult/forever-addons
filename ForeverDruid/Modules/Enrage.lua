@@ -238,4 +238,10 @@ function module:OnEnable()
 	else
 		ns:Print("Enrage är inte kopplad än. Skriv /reload när du är inne på druiden.")
 	end
+
+	ns:RegisterButton({
+		key = "enrage",
+		label = "Enrage",
+		frame = frame,
+	})
 end

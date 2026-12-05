@@ -337,4 +337,10 @@ function module:OnEnable()
 	else
 		ns:Print("Faerie Fire är inte kopplad än. Skriv /reload när du är inne på druiden.")
 	end
+
+	ns:RegisterButton({
+		key = "faerieFire",
+		label = "Faerie Fire",
+		frame = frame,
+	})
 end

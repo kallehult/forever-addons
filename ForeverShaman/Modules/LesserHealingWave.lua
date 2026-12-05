@@ -246,4 +246,10 @@ function module:OnEnable()
 	else
 		ns:Print("Lesser Healing Wave är inte kopplad än. Skriv /reload när du är inne på shamanen.")
 	end
+
+	ns:RegisterButton({
+		key = "lesserHealingWave",
+		label = "Lesser Healing Wave",
+		frame = frame,
+	})
 end

@@ -383,4 +383,10 @@ function module:OnEnable()
 	else
 		ns:Print("Lightning Bolt är inte kopplad än. Skriv /reload när du är inne på shamanen.")
 	end
+
+	ns:RegisterButton({
+		key = "maelstromBolt",
+		label = "Lightning Bolt",
+		frame = frame,
+	})
 end

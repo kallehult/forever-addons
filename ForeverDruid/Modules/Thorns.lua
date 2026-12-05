@@ -212,6 +212,9 @@ function module:OnEnable()
 	end
 
 	local function Announce()
+		if not ns:IsButtonShown("thorns") then
+			return
+		end
 		PlayAlertSound()
 		banner:SetAlpha(1)
 		banner:Show()
@@ -440,4 +443,11 @@ function module:OnEnable()
 	else
 		ns:Print("Klicket är inte kopplat än. Skriv /reload när du är inne på druiden.")
 	end
+
+	ns:RegisterButton({
+		key = "thorns",
+		label = "Thorns",
+		frame = frame,
+		extras = { banner },
+	})
 end

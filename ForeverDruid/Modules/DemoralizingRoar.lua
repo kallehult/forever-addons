@@ -322,4 +322,10 @@ function module:OnEnable()
 	else
 		ns:Print("Demoralizing Roar är inte kopplad än. Skriv /reload när du är inne på druiden.")
 	end
+
+	ns:RegisterButton({
+		key = "demoralizingRoar",
+		label = "Demoralizing Roar",
+		frame = frame,
+	})
 end
